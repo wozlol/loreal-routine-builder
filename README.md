@@ -1,6 +1,6 @@
 # Project 9: L'Oréal Routine Builder
 
-Live site: https://wozlol.github.io/09-prj-loreal-routine-builder/
+Live site: https://wozlol.github.io/loreal-routine-builder/
 
 Browse L'Oréal products, select the ones you like, and generate a personalized routine with AI. Then ask follow-up questions about it.
 
